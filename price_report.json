@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-11-30T20:18:26.900551+00:00",
+  "checked_at": "2026-12-02T04:34:21.680786+00:00",
   "results": [
     {
       "shop": "Amazon",
@@ -25,10 +25,10 @@
       "shop": "3DJake",
       "url": "https://www.3djake.de/twotrees/ttc450-ultra-cnc-fraesmaschine",
       "title": "Twotrees TTC450 Ultra CNC Fräsmaschine, 1 Stk",
-      "listed_price": 539.99,
+      "listed_price": 599.99,
       "shipping": 0.0,
-      "total": 539.99,
-      "status": "ok"
+      "total": 599.99,
+      "status": "over_threshold"
     },
     {
       "shop": "Geekbuying",
