@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-09T22:30:23.819511+00:00",
+  "checked_at": "2026-12-11T00:16:01.290492+00:00",
   "results": [
     {
       "shop": "Amazon",
@@ -16,7 +16,7 @@
     {
       "shop": "TwoTrees EU",
       "url": "https://eu.twotrees3d.com/de/products/twotrees-ttc450-ultra-cnc-router-machine",
-      "title": "Twotrees TTC450 Ultra CNC-Fräsmaschine für Desktop-Gravuren",
+      "title": "TwoTrees TTC450 Ultra CNC-Fräsbine für Tischgravuren",
       "listed_price": 689.0,
       "status": "shipping_unknown",
       "reason": "Versandkosten bitte in config.json ergänzen; Preis nicht als Endpreis werten."
