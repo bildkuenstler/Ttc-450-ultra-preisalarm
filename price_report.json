@@ -1,11 +1,11 @@
 {
-  "checked_at": "2026-12-27T14:37:55.814906+00:00",
+  "checked_at": "2026-12-28T17:53:43.729530+00:00",
   "results": [
     {
       "shop": "Amazon",
       "url": "https://www.amazon.de/dp/B0G4WBRMRH",
       "status": "unverified",
-      "reason": "Abfrage fehlgeschlagen (HTTPError); manuell prüfen."
+      "reason": "Kein zuverlässig zuordenbarer Preis gefunden."
     },
     {
       "shop": "AliExpress",
